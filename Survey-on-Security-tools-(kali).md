@@ -1,5 +1,5 @@
 # Information Gathering tools
-## **1. dmitry (Deepmagic Information Gathering Tool)**
+## 1. dmitry (Deepmagic Information Gathering Tool)**
 ### High-Level Summary
 > Dmitry is a free and open-source tool which is used for information gathering. Dmitry stands for DeepMagic Information Gathering Tool. It’s a command-line tool Using Dmitry tool You can collect information about the target, this information can be used for social engineering attacks. It can be used to gather a number of valuable pieces of information.
 ### Recommendations
@@ -23,7 +23,7 @@ We can scan all subdomains of an Ip address of a host
 
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/672a45e3-f35a-4185-bb9d-928696671ce5)
 
-## **2. Nmap(Network Mapper)
+## 2. Nmap(Network Mapper)
 ### High-Level Summary
 > NMAP uses raw IP packets in novel ways to determine which hosts are available on the network, what services (application name and version) those hosts are offering, which operating systems (and OS versions) they are running, what type of packet filters/firewalls are in use, etc.
 ### Recommendations
@@ -39,5 +39,29 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5bd027c8-d4e7-4dbb-a1cf-83de96b6e34c)
 ### Report – House Cleaning
 > Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/c933f7bf-31e4-4c5f-93a9-59f1fa32b441)
+
+## 3. Maltego
+### High-Level Summary
+> Maltego is an open-source intelligence forensic application. Which will help you to get more accurate information and in a smarter way. In simple words, it is an information-gathering tool.
+### Recommendations
+> This Tool is majorly used in port scanning and security auditing.
+### Methodologies
+> Its free utility tool available in kali linux
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/0f857cad-a44a-493c-8ed5-03acb009ea0e)
+### Information Gathering
+> Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports.
+### Service Enumeration
+> N.A.
+### Penetration
+> We can get the information of open ports in that particular domain
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
+# Vulnerability Analysis Tools
+
+
+
 
 
