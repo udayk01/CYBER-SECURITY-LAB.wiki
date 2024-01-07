@@ -162,6 +162,8 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/ed627d70-d3a8-4912-91f3-00d39205e4f0)
 
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/085db268-b9ef-43f1-bb5f-cba13c4ce2f8)
+
 ### Service Enumeration
 > N.A.
 ### Penetration
