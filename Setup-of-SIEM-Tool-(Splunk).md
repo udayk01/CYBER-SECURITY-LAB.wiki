@@ -39,4 +39,43 @@
 
 # Steps to Install and Configure Splunk
 1. First of all install Splunk Enterprise on your host OS can be windows, kali Linux , Mac
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/d6c11bfd-3c86-4837-9b85-6f24aa126c23)
+
 2. After Installing setup with Username and Password in Splunk Enterprise
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/673eda89-5b79-4216-96bb-efb71279c153)
+
+3. Go into Settings and Configure the universal forwarder to send data to the Splunk Enterprise indexer by adding a new receiving port as 9997
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6d1f3bd2-d406-49d8-8ecf-61eaf78c1945)
+
+4. Now Start Installing Universal Forwarder in the system where you usually attack in my case i have done in kali linux
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/49449996-9c5c-4414-81b2-a6c665125826)
+
+5. Now start with accepting license and set up username and Password
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/24c6514c-f8d4-4a1e-92c5-e9b88c5b005c)
+
+6. Now Configure with 2 parameters
+* ./splunk add forward-server :9997
+* ./splunk set deploy-poll : (This you have to enable on Universal Forwarder where host ipaddress will be of the system on which universal forwarder is downloaded and management port no. you have to specify)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/ec3d0b3e-2aab-43b6-92f8-28d3e5a79f57)
+
+7. We have to write a command what to monitor
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/05b52ee0-dc95-4e96-b790-cf3b8d69facb)
+
+8. Now restart the splunk
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/15016a53-9f39-46b6-bb64-1ea9f08613a2)
+
+9. Realtime Logs on SIEM Tool:
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/20327a27-f34e-4afb-91c1-cfb78d753fa3)
+
+
+
+
