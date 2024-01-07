@@ -60,7 +60,22 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
 
 # Vulnerability Analysis Tools
-
+## 1. Nikto
+### High-Level Summary
+> Nikto is an open-source web server scanner which performs comprehensive tests against web servers for multiple items. You can use Nikto with any web servers like Apache, Nginx, IHS, OHS, Litespeed, and so on. Nikto can check for server configuration items such as the presence of multiple index files, HTTP server options, and will attempt to identify installed web servers and software. Items and plugins scanned by Nikto are frequently updated and can be automatically updated.
+### Recommendations
+> This Tool is majorly used in port scanning and security auditing.
+### Methodologies
+> Its free utility tool available in kali linux
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/fba81a2d-9fc1-4b5d-a33b-7e7de22ce4a8)
+### Information Gathering
+> Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports. 
+### Service Enumeration
+> N.A.
+### Penetration
+> We can get the information of open ports in that particular domain
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
 
 
 
