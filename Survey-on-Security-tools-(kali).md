@@ -1,5 +1,5 @@
 # Information Gathering tools
-## 1. dmitry (Deepmagic Information Gathering Tool)**
+## 1. dmitry (Deepmagic Information Gathering Tool)
 ### High-Level Summary
 > Dmitry is a free and open-source tool which is used for information gathering. Dmitry stands for DeepMagic Information Gathering Tool. It’s a command-line tool Using Dmitry tool You can collect information about the target, this information can be used for social engineering attacks. It can be used to gather a number of valuable pieces of information.
 ### Recommendations
@@ -88,6 +88,21 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 ### Information Gathering
 > We can conduct host discovery, custom port scanning, and custom discovery options.
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/4a95b41e-cda3-4db2-98c4-0529f81fe744)
+### Service Enumeration
+> N.A.
+### Penetration
+> We can get the information of open ports of host and many more options like auto detecting CVE
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
+## 3. Nmap Scripting Engine (NSE)
+### High-Level Summary
+> The Nmap Scripting Engine (NSE) is a powerful component of the Nmap (Network Mapper) tool that allows users to automate a variety of tasks during network exploration and security scanning. NSE is designed to extend the functionality of Nmap by enabling users to run scripts to perform tasks beyond traditional port scanning. These scripts can be used to gather additional information about target systems, detect vulnerabilities, or even automate exploitation. Nmap Scripts are written in Lua Language
+### Recommendations
+> Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration).
+### Information Gathering
+> We can conduct host discovery, custom port scanning, and custom discovery options.
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/b94e77d7-5900-45c7-afaa-bbd40ae0a2ad)
 ### Service Enumeration
 > N.A.
 ### Penetration
