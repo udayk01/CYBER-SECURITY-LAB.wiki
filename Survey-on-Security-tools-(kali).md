@@ -326,16 +326,37 @@ The purpose of sqlmap is to find and take benefit of SQL injection vulnerabiliti
 
 # Reverse Engineering Tools
 ## 1. Nasm
-High-Level Summary
+### High-Level Summary
+> NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+### Recommendations
+> This tool Nasm very useful when we have understand the machine level language and what it does.
+### Methodologies
+> NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+### Information Gathering
 
-NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/9b6af4fd-4c0e-4f2f-8f9b-381557e57f56)
 
-Recommendations
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
 
-This tool Nasm very useful when we have understand the machine level language and what it does.
+## 2. Radare2
+### High-Level Summary
+> Radare2 is an open-source framework for reverse engineering and binary analysis. It provides a comprehensive set of tools for examining, analyzing, and understanding binary files.
+### Recommendations
+> Radare2 is used by a diverse group of individuals, including security professionals, researchers, and hobbyists. It is particularly useful for reverse engineers, who rely on tools like r2 to understand and analyze code at a low level. This article will introduce you to radare2 and explore its key features and benefits.
+### Methodologies
+> Disassembling and analyzing code, Debugging with Radare2 is also possible
+### Information Gathering
 
-Methodologies
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/2a95372c-6393-487b-95ea-cfacbd850a77)
 
-NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
-
-Information Gathering
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
