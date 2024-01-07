@@ -192,6 +192,150 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 ### Report – House Cleaning
 > Same as above
 
+# Database Management Tools
+## 1. SqlMap
+### High-Level Summary
+> Sqlmap is a python based tool; therefore it should operate on any system that supports Python. The purpose of sqlmap is to find and take benefit of SQL injection vulnerabilities in web applications.
+### Recommendations
+> It includes a robust detection engine, numerous specialist features for the ultimate penetration tester, and a wide range of switches that span database fingerprinting, data retrieval from databases, access to the underlying file system, and executing commands on the operating system via out-of-band connections.
+### Methodologies
+> When it detects one or more SQL injections on the target host, the user can choose from a number of options, including performing an extensive back-end database management system fingerprint, retrieving DBMS session user and database, enumerating users, password hashes, privileges, databases, dumping entire or user-specific DBMS table/columns, running his own SQL statement, reading particular files on the file system and more.
+### Information Gathering
+The purpose of sqlmap is to find and take benefit of SQL injection vulnerabilities in web applications.
 
+![Screenshot 2024-01-07 224121](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/bda05b12-51a2-438f-b9cb-9b3513770c28)
 
+### Service Enumeration
+> N.A.
+### Penetration
+> By giving DBMS credentials, IP address, port, and a database name, it is possible to connect to the database directly without using SQL injection.
+### Report – House Cleaning
+> Same as above
 
+# Password Attacks Tools
+## 1. Medussa
+### High-Level Summary
+> Medusa is a modular, speedy, and parallel, login brute-forcer. It is a very powerful and lightweight tool. Medusa tool is used to brute-force credentials in as many protocols as possible which eventually lead to remote code execution. It currently has over 21 modules, some of which are: PcAnywhere, POP3, CVS, FTP etc.
+### Recommendations
+> N.A.
+### Methodologies
+> It works on bruteforce method
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/ca6e09b1-6994-4cf8-92ca-0c816ecf54c5)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> It uses the wordlist which is available on kali linux and apply brute force method
+### Report – House Cleaning
+> Same as above
+
+## 2. Crunch
+### High-Level Summary
+> In order to hack a password, we have to try a lot of passwords to get the right one. When an attacker uses thousands or millions of words or character combinations to crack a password there is no surety that any one of those millions of combinations will work or not
+### Recommendations
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+### Methodologies
+> crunch is a wordlist generating tool that comes pre-installed with Kali Linux. It is used to generate custom keywords based on wordlists. It generates a wordlist with permutation and combination. We could use some specific patterns and symbols to generate a wordlist.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/892d67b8-1eb8-43b7-b4db-2350e1e98c1d)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> It uses the wordlist which is available on kali linux and apply brute force method
+### Report – House Cleaning
+> Same as above
+
+## 3. Hash Identifier
+### High-Level Summary
+> As the name is it used to identify the type of hashes that is given as input further based on the hash information we can crack hash using any other tools.
+### Recommendations
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+### Methodologies
+> It simply suggests type of hash whether its of MD5 or hash
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/388f1951-a9e5-4279-a7f8-7dc84f2afd7c)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+# Wireless attacks Tools
+
+## 1.Wifite
+### High-Level Summary
+> Wifite is a tool to audit WEP or WPA encrypted wireless networks. It uses aircrack-ng, pyrit, reaver, tshark tools to perform the audit.
+### Recommendations
+> This collection of a different combination of characters is called a wordlist. And in order to crack a password or a hash, we need to have a good wordlist which could break the password. So to do so we have a tool in Kali Linux called crunch.
+### Methodologies
+> When cracking the passwords for multiple networks it sorts them based on their signal strength. Packed with a lot of customizing options to improve the effectiveness of the attack. Changes mac address while attacking to make the attacker anonymous.
+### Information Gathering
+> If an attacker finds any target not appropriate to be attacked, so it allows the attacker to block the attack for the specific network. It saves all passwords to a separate file.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/caccddc9-22a1-4493-9166-4f2feb59c90f)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 2. Revear
+### High-Level Summary
+> Reaver is a package that is a handy and effective tool to implement a brute force attack against Wifi Protected Setup (WPS) registrar PINs to recover WPA/WPA2 passphrases. It is depicted to be a robust and practical attack against WPS, and it has been tested against a wide variety of access points and WPS implementations. In today’s time hacking WPA/WPA2 is exceptionally a tedious job.
+### Recommendations
+> Normal Dictionary attack could take days, and still will not succeed. On average Reaver will take 4-10 hours to recover the target AP’s plain text WPA/WPA2 passphrase, depending on the AP. Generally, it takes around half of this time to guess the correct WPS pin and recover the passphrase.
+### Methodologies
+> First we can scan the available networks with airodump-ng and selected one network and we will take the bssid of that network and we will give the input to the reaver and try to brutteforce the password.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/46574fbc-3666-4274-8bd5-78568a68c7ef)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 3. Aircrack Ng
+### High-Level Summary
+> Aircrack-ng is a popular open-source tool suite used for penetration testing and network security assessments. It is specifically designed for assessing the security of Wi-Fi networks. 
+### Recommendations
+> Normal Dictionary attack could take days, and still will not succeed. On average Reaver will take 4-10 hours to recover the target AP’s plain text WPA/WPA2 passphrase, depending on the AP. Generally, it takes around half of this time to guess the correct WPS pin and recover the passphrase.
+### Methodologies
+> First we can scan the available networks with airodump-ng and selected one network and we will take the bssid of that network and we will give the input to the reaver and try to brutteforce the password.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5014890a-f137-487b-8d17-534abbdfee2a)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+# Reverse Engineering Tools
+## 1. Nasm
+High-Level Summary
+
+NASM stands for Netwide Assembler. It's a popular assembler for the x86 architecture used in many Unix-like operating systems, including Linux.
+
+Recommendations
+
+This tool Nasm very useful when we have understand the machine level language and what it does.
+
+Methodologies
+
+NASM take assembly language code, which is a low-level programming language that closely maps to machine code, and convert it into machine code or object code that a computer's processor can understand and execute.
+
+Information Gathering
