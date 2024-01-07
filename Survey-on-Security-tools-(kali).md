@@ -23,4 +23,21 @@ We can scan all subdomains of an Ip address of a host
 
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/672a45e3-f35a-4185-bb9d-928696671ce5)
 
+## **2. Nmap(Network Mapper)
+### High-Level Summary
+> NMAP uses raw IP packets in novel ways to determine which hosts are available on the network, what services (application name and version) those hosts are offering, which operating systems (and OS versions) they are running, what type of packet filters/firewalls are in use, etc.
+### Recommendations
+> This Tool is majorly used in port scanning and security auditing
+### Methodologies
+> Its free utility tool available in kali linux
+### Information Gathering
+Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports.
+### Service Enumeration
+> N.A
+### Penetration
+> We can get the information of open ports in that particular domain
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5bd027c8-d4e7-4dbb-a1cf-83de96b6e34c)
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
 
