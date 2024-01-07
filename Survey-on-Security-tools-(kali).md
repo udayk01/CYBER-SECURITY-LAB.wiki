@@ -36,7 +36,9 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > N.A
 ### Penetration
 > We can get the information of open ports in that particular domain
+
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5bd027c8-d4e7-4dbb-a1cf-83de96b6e34c)
+
 ### Report – House Cleaning
 > Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
 
@@ -49,7 +51,9 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > This Tool is majorly used in port scanning and security auditing.
 ### Methodologies
 > Its free utility tool available in kali linux
+
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/0f857cad-a44a-493c-8ed5-03acb009ea0e)
+
 ### Information Gathering
 > Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports.
 ### Service Enumeration
@@ -67,7 +71,9 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > This Tool is majorly used in port scanning and security auditing.
 ### Methodologies
 > Its free utility tool available in kali linux
+
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/fba81a2d-9fc1-4b5d-a33b-7e7de22ce4a8)
+
 ### Information Gathering
 > Discovers Hosts, Scanning order and port specification, The detection of service or version and operating system, Scanning Ports. 
 ### Service Enumeration
@@ -84,10 +90,14 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration).
 ### Methodologies
 > Its free utility tool available in kali linux which is GUI Based and also we can customize it.
+
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/c9993f06-6a8c-4fce-82d0-1e453978dcfc)
+
 ### Information Gathering
 > We can conduct host discovery, custom port scanning, and custom discovery options.
+
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/4a95b41e-cda3-4db2-98c4-0529f81fe744)
+
 ### Service Enumeration
 > N.A.
 ### Penetration
@@ -102,9 +112,39 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration).
 ### Information Gathering
 > We can conduct host discovery, custom port scanning, and custom discovery options.
+
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/b94e77d7-5900-45c7-afaa-bbd40ae0a2ad)
+
 ### Service Enumeration
 > N.A.
+### Penetration
+> We can get the information of open ports of host and many more options like auto detecting CVE
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
+# Web Application Analysis Tools
+## 1.Burp Suite
+### High-Level Summary
+> Burp Suite is a cybersecurity tool designed for web application security testing. It is help in finds bugs in the websites and is gui based tool. There are 3 additions of burp suite
+*  Burp suite community (Free)
+*  Burp suite professional
+*  Burp suite Enterprise
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/db6ca6cb-d27f-441f-9e6f-ce832b15dad2)
+
+### Recommendations
+> It is used to perform security testing in web application and also finding exploits in that surface.
+### Methodologies
+> It contain many features some them are
+* Proxy: Burp Suite acts as a proxy server between the user's browser and the target web application. It allows the user to intercept and modify the communication between the two, enabling the analysis and manipulation of HTTP requests and responses.
+* Intruder: Burp Intruder is a powerful tool for performing automated attacks against web applications. It can be used to test the susceptibility of an application to different types of attacks, such as brute force and parameter tampering.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/64670b3b-eb28-42e5-945c-39f3aa57a08c)
+
+### Information Gathering
+> We can conduct host discovery, custom port scanning, and custom discovery options.
+### Service Enumeration
+> N.A
 ### Penetration
 > We can get the information of open ports of host and many more options like auto detecting CVE
 ### Report – House Cleaning
