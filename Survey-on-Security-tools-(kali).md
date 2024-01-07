@@ -570,6 +570,59 @@ The purpose of sqlmap is to find and take benefit of SQL injection vulnerabiliti
 ### Report – House Cleaning
 > Same as above
 
+# Reporting Tools
+## 1. Cherry tree
+### High Level summary
+> CherryTree is a hierarchical note taking application, featuring rich text, syntax highlighting, images handling, hyperlinks, import/export with support for multiple formats, support for multiple languages, and more.\
+### Recommendation
+> It is recommended use for affective note and report making
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/2acf524e-2034-4471-b7e1-e6c2d84c18fe)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 2. Pipal
+### High Level summary
+> Pipal is a password analysis and research tool used to analyze password lists and patterns, providing insights into password security and helping identify common or weak passwords.
+### Recommendation
+> It is recommended to use when we have analyze certain wordlist that is manually created and test it's efficiency.
+### Information Gathering 
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/28c31fbc-7cab-46b0-809d-037404100475)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 3. Cutycapt
+### High Level summary
+> CutyCapt is a small cross-platform command-line utility to capture WebKit’s rendering of a web page into a variety of vector and bitmap formats, including SVG, PDF, PS, PNG, JPEG, TIFF, GIF, and BMP.
+### Recommendation
+> Cutycapt is recommended for use when there is a need to capture screenshots of web pages from the command line.
+### Information Gathering 
+ 
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/b1373c0a-7e87-4c1b-91e5-d81a8cda031a)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+
+
+
+
 
 
 
