@@ -1,0 +1,26 @@
+# Information Gathering tools
+## **1. dmitry (Deepmagic Information Gathering Tool)**
+### High-Level Summary
+> Dmitry is a free and open-source tool which is used for information gathering. Dmitry stands for DeepMagic Information Gathering Tool. It’s a command-line tool Using Dmitry tool You can collect information about the target, this information can be used for social engineering attacks. It can be used to gather a number of valuable pieces of information.
+### Recommendations
+> Information Gathering Tool through which we can get all basic required information of it
+### Methodologies
+> In Kali Linux only it is pre defined tool which can be used for Information Gathering Scope of this Tool is to scan possible subdomains, email addresses, tcp port scan of a host, lookup on the IP address of a host.
+### Service Enumeration
+> By this we can get to know which all are live application running on the system
+### Penetration
+> N.A
+### System Vulnerable:
+> dmitry -s domain
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6d64e983-7499-4f54-8d4b-fc39f3b966c1)
+
+We can scan all subdomains of an Ip address of a host
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/40181af0-a8dc-4722-b816-8e8e62f882c2)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/672a45e3-f35a-4185-bb9d-928696671ce5)
+
+
