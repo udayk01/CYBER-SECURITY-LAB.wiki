@@ -360,3 +360,218 @@ The purpose of sqlmap is to find and take benefit of SQL injection vulnerabiliti
 > N.A
 ### Report – House Cleaning
 > Same as above
+
+# Exploitation tools
+## 1. Metasploit
+### High-Level Summary
+> Metasploit is an open-source platform that supports vulnerability research, exploit development, and the creation of custom security tools.It contains many exploits and we can get exploit to many well known vulnerabilities. And it also supports some scanners to.
+
+### Recommendations
+> N.A.
+### Methodologies
+> Disassembling and analyzing code, Debugging with Radare2 is also possible
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/c9030a50-e73f-4315-86dc-1cf2044516d5)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/be99d993-8fb4-45d1-a702-2677c2325f51)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 2. Searchsploit
+### High-Level Summary
+> SearchSploit is a command-line search tool for Exploit-DB that allows you to take a copy of the Exploit Database with you.
+### Recommendations
+> SearchSploit is very useful for security assessments when you don’t have Internet access because it gives you the power to perform detailed offline searches for exploits in the saved Exploit-DB.
+### Methodologies
+> suppose we are taking the vulnerable machine here i.e 192.168.219.129 we get some info about the services that are running on the port here take port 21 so the service running on the port 21 is vsftpd 2.3.4 if try check for the possible exploit in searchsploit we can get the result.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/e74e35ac-dbf8-4021-81ef-340940ac9bb6)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+# Sniffing and Spoofing tools
+## 1. Wireshark
+### High-Level Summary
+> Wireshark is a free and open-source packet analyzer tool used for network troubleshooting, analysis, and communication protocol development and education.
+### Recommendations
+> It captures network traffic from ethernet, Bluetooth, wireless (IEEE.802.11), and frame relay connections, among others, and stores that data for offline analysis.
+### Methodologies
+> This image shows the main page of the wireshark it contains many options for capturing the traffic the we select interface eg eth0 for etherenet we can see that some traffic going through eth0 we can select the interface and start the capture.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/07cc7917-9f94-4290-ad6c-edb0460788fb)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/a7f05912-8443-47dd-b9d5-2dedce616dbe)
+### Service Enumeration
+> N.A.
+### Penetration
+> We can filter as per our requirement which we need.
+### Report – House Cleaning
+> Same as above
+
+## 2. TcpDump
+### High-Level Summary
+> This program allows you to dump the traffic on a network. tcpdump is able to examine IPv4, ICMPv4, IPv6, ICMPv6, UDP, TCP, SNMP, AFS BGP, RIP, PIM, DVMRP, IGMP, SMB, OSPF, NFS and many other packet types.
+### Recommendations
+> It can be used to print out the headers of packets on a network interface, filter packets that match a certain expression. You can use this tool to track down network problems, to detect attacks or to monitor network activities.
+### Methodologies
+> we use tcpdump command to run tcpdump -i to specify interface here we are using eth0 interface that is ethernet -v increase the verbosity are make the output more readable.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/fbb71917-7c4d-4ea9-ac64-2fae83513c53)
+
+###Service Enumeration
+> N.A.
+### Penetration
+> N.A.
+### Report – House Cleaning
+> Same as above
+
+## 3. Macchanger
+### High-Level Summary
+> GNU MAC Changer is an utility that makes the maniputation of MAC addresses of network interfaces easier. MAC addresses are unique identifiers on networks, they only need to be unique, they can be changed on most network hardware.
+### Recommendations
+> Kali linux comes pre installed with a tool called macchanger which allows us to change mac address on a temporary basis.
+### Methodologies
+> If you have prior experience with Kali Linux then you would understand that eth0 is the name of the system’s networking interface card or NIC.Always remember to specify the name of the interface whenever working with macchanger. Let us now change into a particular mac address,If you observe the help option then you can see that in order to that we need to use the -m argument.Use the help option well if you want to get proficient in using professional tools.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/bb00af0d-3a4e-418c-8c4c-884d58af42bb)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> Sometimes to manipulate the mac address we have to change the device Mac Address
+### Report – House Cleaning
+> Same as above
+
+# Post Exploitation Tool
+## 1. Netcat
+### High-Level Summary
+> A simple Unix utility which reads and writes data across network connections using TCP or UDP protocol. It is designed to be a reliable “back-end” tool that can be used directly or easily driven by other programs and scripts
+### Recommendations
+> At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+### Methodologies
+> suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/b9ee43f3-f5b6-4a33-a698-3734970fb2d5)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 2. Weevely
+### High-Level Summary
+> Weevely is a stealth PHP web shell that simulate telnet-like connection. It is an essential tool for web application post exploitation, and can be used as stealth backdoor or as a web shell to manage legit web accounts, even free hosted ones.
+### Recommendations
+> At the same time it is a feature-rich network debugging and exploration tool, since it can create almost any kind of connection you would need and has several interesting built-in capabilities.
+### Methodologies
+> suppose when generated and ran the payload in the target machine we got the reverse shell using netcat
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/51d7cf25-e6da-4beb-8335-36875dcd4ee9)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 3. mimikatz
+### High-Level Summary
+> Mimikatz is also capable of assisting in lateral movements and privilege escalations. Attacks like Pass-the-Hash, Pass-the-Ticket, Over-Pass-the-Hash, Kerberoasting etc. can also be achieved with Mimikatz.
+### Recommendations
+> Mimikatz abuses and exploits the Single Sign-On functionality of Windows Authentication that allows the user to authenticate himself only once in order to use various Windows services.
+### Methodologies
+> After a user logs into Windows, a set of credentials is generated and stored in the Local Security Authority Subsystem Service (LSASS) in the memory. As the LSASS is loaded in memory, when invoked mimikatz loads its dynamic link library (dll) into the library from where it can extract the credential hashes and dumps them onto the attacking system, and might even give us cleartext passwords.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5223d6bd-52c3-45a5-9479-3435a7bd84c7)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+# Social Engineering Tools
+## 1. SET(Social Engineering Tool kit)
+### High-Level Summary
+>The Social-Engineer Toolkit (SET) is an open-source Python-driven tool aimed at penetration testing around Social-Engineering.It can be used to perform various social engineering attacks like email phisphing, site phisphing etc.
+### Recommendations
+> The Spear-phishing module allows you to specially craft email messages and send them to your targeted victims with attached FileFormatmalicious payloads. For example, sending malicious PDF document which if the victim opens, it will compromise the system.
+### Methodologies
+> The web attack module is a unique way of utilizing multiple web-based attacks in order to compromise the intended victim. This module is used by performing phishing attacks against the victim if they click the link. There is a wide variety of attacks that can occur once they click a link.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/710bb834-499f-4ebb-8fbd-465f6163e9ed)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/bd0f8dac-fb67-4fa7-86cd-c00ec3483e9f)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+# Forensic Tools
+## 1. BinWalk
+### High-Level Summary
+> Binwalk is a great tool when we have a binary image and have to extract embedded files and executable codes out of them.
+### Recommendations
+> It is even used to identify the files and codes which are embedded inside the firmware images. Binwalk is compatible with magic signatures for UNIX file utility as it uses libmagic library.
+### Methodologies
+> binwalk supports a variety of command-line options that allow you to customize the analysis and extraction process, such as the signature database to use, the output format, or the extraction options. You can use these options to fine-tune the analysis and extraction to suit your needs.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/48daf9ef-87d8-4890-bb24-1740f5bdf800)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+## 2. Autopsy
+### High-Level Summary
+> Autopsy is a digital forensics tool that is used to gather the information form forensics. Or in other words, this tool is used to investigate files or logs to learn about what exactly was done with the system.
+### Recommendations
+> It could even be used as a recovery software to recover files from a memory card or a pen drive.
+### Methodologies
+> Autopsy comes pre-installed in Kali Linux Just type “autopsy” in the terminal.
+### Information Gathering
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/4fc04452-ad54-45b9-89c8-22ddacaeb592)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> N.A
+### Report – House Cleaning
+> Same as above
+
+
+
+
+
+
