@@ -77,6 +77,24 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 ### Report – House Cleaning
 > Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
 
+## 2. Legion
+### High-Level Summary
+> Legion tool is a super-extensible and semi-automated network penetration testing framework.GUI with panels and a long list of options that allow pentesters to quickly find and exploit attack vectors on hosts. It has the feature of real-time auto-saving of project results and tasks. Legion also provides services like Automatic recon and scanning with NMAP, whataweb, sslyzer, Vulners, webslayer, SMBenum, dirbuster, nikto, Hydra, and almost 100 auto-scheduled scripts are added to it. Modular functionality of Legion Tool allows users to easily customize Legion.
+### Recommendations
+> Automatic detection of CVEs (Common Vulnerabilities and Exposures and CPEs (Common Platform Enumeration).
+### Methodologies
+> Its free utility tool available in kali linux which is GUI Based and also we can customize it.
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/c9993f06-6a8c-4fce-82d0-1e453978dcfc)
+### Information Gathering
+> We can conduct host discovery, custom port scanning, and custom discovery options.
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/4a95b41e-cda3-4db2-98c4-0529f81fe744)
+### Service Enumeration
+> N.A.
+### Penetration
+> We can get the information of open ports of host and many more options like auto detecting CVE
+### Report – House Cleaning
+> Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
 
 
 
