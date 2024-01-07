@@ -123,7 +123,7 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
 
 # Web Application Analysis Tools
-## 1.Burp Suite
+## 1. Burp Suite
 ### High-Level Summary
 > Burp Suite is a cybersecurity tool designed for web application security testing. It is help in finds bugs in the websites and is gui based tool. There are 3 additions of burp suite
 *  Burp suite community (Free)
@@ -149,6 +149,46 @@ Discovers Hosts, Scanning order and port specification, The detection of service
 > We can get the information of open ports of host and many more options like auto detecting CVE
 ### Report – House Cleaning
 > Clean up was conducted after assessment of each target to remove any artifacts from the penetration test. The removals included any user accounts created and any files uploaded to the targets. Additionally, any configuration changes made were reverted to their original state.
+
+## 2. WPScan-(WordPress Scan)
+### High-Level Summary
+> WordPress is known to have many flaws and vulnerabilities. WPScan will scan the WordPress website for its version, plugins, users and also has an in-built password cracker
+### Recommendations
+> This is used specifically for Websites hosted on WordPress.
+### Methodologies
+> Checking the version of WordPress used and associated vulnerabilities for that version. Checks for database dumps that may be openly accessible.
+### Information Gathering
+> We can conduct host discovery, custom port scanning, and custom discovery options.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/ed627d70-d3a8-4912-91f3-00d39205e4f0)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> We can get the information of open ports of host and many more options like auto detecting CVE
+### Report – House Cleaning
+> Same as above
+
+## 3. WhatWeb
+### High-Level Summary
+> WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices.
+### Recommendations
+> It scans website with aggression level set to 1 -v is for more readablility
+### Methodologies
+> This tool can identify and recognize all the web technologies available on the target website. This tool can identify technologies used by websites such as blogging, content management system, all JavaScript libraries. .
+### Information Gathering
+> We can conduct host discovery, custom port scanning, and custom discovery options.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/d8d583a3-cc81-4dbc-aa24-3bd33b7f8c86)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/680ac296-4977-4663-990a-34964897da80)
+
+### Service Enumeration
+> N.A.
+### Penetration
+> WhatWeb is responsible for grabbing particular information from the target website. Whatweb works as an information-gathering tool and can identify all the email addresses, SQL errors, technology used in the website.
+### Report – House Cleaning
+> Same as above
 
 
 
