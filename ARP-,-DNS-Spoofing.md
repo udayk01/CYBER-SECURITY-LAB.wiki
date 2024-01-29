@@ -31,6 +31,17 @@
 
 >> After we set the targets perform ARP poisoning.
 
+![Screenshot 2024-01-29 222544](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/0c8f6ae3-0a39-49dc-8205-a9178f3080f3)
+
+>> In the Victim we are logging in on an HTTP 
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/38ecdcce-9026-4e99-be39-4832ee77876b)
+
+>> As we can see the ETTERCAP has captured the username and password
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6ba113c1-1baf-4c7e-a04a-b5eadf22cd0d)
+
+
 
 
 
