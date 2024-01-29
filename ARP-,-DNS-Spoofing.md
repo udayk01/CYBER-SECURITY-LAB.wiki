@@ -41,6 +41,10 @@
 
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6ba113c1-1baf-4c7e-a04a-b5eadf22cd0d)
 
+### Splunk Logs
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6349199d-f15a-4857-8d00-33f837b73d6a)
+
+
 
 
 
