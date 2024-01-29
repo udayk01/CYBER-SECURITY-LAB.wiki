@@ -44,6 +44,68 @@
 ### Splunk Logs
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6349199d-f15a-4857-8d00-33f837b73d6a)
 
+## DNS Spoofing
+> In a DNS spoofing attack, the attacker exploits vulnerabilities in the DNS resolution process to provide false information to a DNS resolver, which is responsible for translating domain names into IP addresses. The goal of DNS spoofing is to redirect users to a fraudulent website or to intercept sensitive information.
+
+### Cause of the attack
+> 1. Weaknesses in DNS Protocol: 
+The DNS protocol itself can have vulnerabilities that attackers exploit. For example, if the DNS messages are not adequately protected, an attacker might inject false DNS responses into the system.
+> 2. Lack of DNS Security Extensions (DNSSEC): 
+DNSSEC is a suite of extensions to DNS designed to add an additional layer of security by signing DNS data with cryptographic signatures. If DNSSEC is not implemented or configured incorrectly, it can leave the DNS system susceptible to spoofing attacks
+
+### Prevention
+> To prevent DNS spoofing, organizations and individuals should implement several key measures. Firstly, deploy DNS Security Extensions (DNSSEC) to authenticate and verify the integrity of DNS data through cryptographic signatures. Additionally, configure DNS resolvers to limit open access, ensuring they respond only to authoritative queries.
+
+### Performing the attack
+> So to perform the attack we will be using the DNS spoof plugin that is available in Ettercap that we previously used.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5980928b-fc30-4e77-a7d8-1f813f747835)
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/63b6c643-199d-4484-b3f6-393b1722b7d7)
+
+>> We have to modify /etc/ettercap/etter.conf file and /etc/ettercap/etter.dns to change to perform the dns spoofing attack.
+
+
+>> conf 
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6e81b73e-a3bc-4de0-931d-44c9432e525e)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/20ca5aaa-4793-47c5-9f5e-cd42ab2cef7b)
+
+>> dns
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/ac7a901c-9c66-40df-a2cc-a06d57473340)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/505c25ba-e6cf-4dc2-9532-643fd2246526)
+
+So first start the dns spoofing using the plugin in the Ettercap plugins.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/e4f67e86-62bd-425f-99f1-be2ba20ee407)
+
+>> So we can see that we have dns_spoof plugin. After starting the dns spoofing we will use Arp poisoning again to make the attack successful.
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/09c7a1d8-b969-4e24-8780-1d05dc5e22d9)
+
+>> Now if we try to navigate to the specified website it should goto Apache server running on the attacker machine
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/a5589686-8c9c-4dc2-ab94-72414b5a9998)
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/08645aed-a407-4f74-8362-39dca14c7d12)
+
+> As we can see the attack was successful. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
