@@ -93,6 +93,12 @@ So first start the dns spoofing using the plugin in the Ettercap plugins.
 
 > As we can see the attack was successful. 
 
+### Splunk Logs
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/d29d0319-a936-4206-ac6b-c841845e3ceb)
+
+So we can see in the splunk logs that we were redirected to other website that is a Apache server
+
 
 
 
