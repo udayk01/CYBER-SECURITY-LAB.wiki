@@ -102,4 +102,56 @@ Use the `nmap -sV <target-ip> -oX name.xml`
 
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/3b75e190-f5bb-413b-a779-525d29e84277)
 
+## Try these below questions after completing the above commands. 
+
+### 1. What is a web application firewall? How do you use Nmap to detect a WAF? Perform WAF fingerprint detection using NMAP.
+
+* A Web Application Firewall (WAF) is a security tool designed to protect web applications from various attacks, such as SQL injection, cross-site scripting (XSS), and other common web exploits. WAFs monitor and filter HTTP traffic between a web application and the Internet, identifying and blocking malicious requests before they reach the application.
+
+* To detect a WAF using Nmap, you can use its HTTP WAF fingerprinting feature. This feature sends specially crafted HTTP requests to the target web server and analyzes the responses to identify patterns that indicate the presence of a WAF.
+
+sudo `nmap --script http-waf-fingerprint <target>`
+
+>> Victim machine when firewall is ON
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/69d55705-e7fc-498c-9333-004ccaf34f95)
+
+>> Attacker Machine
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/77f6dcb1-1d76-4b58-9d3f-59a4789d161c)
+
+### 2. What is EXIF data? Try to find EXIF data of images on a website using NMAP NSE.
+* EXIF DATA
+-EXIF (Exchangeable Image File Format) data is a standard for storing metadata in image files, typically used by digital cameras and smartphones. This metadata can include information such as the camera model, exposure settings, GPS coordinates, and timestamps.
+
+* -To find EXIF data of images on a website using Nmap NSE (Nmap Scripting Engine), you can use the http-exif-spider script. This script crawls a website, downloads images, and extracts EXIF data from them. Here's how you can do it:
+
+> sudo `nmap --script http-exif-spider <website>`
+
+>> Attacker Machine
+
+Applying on Victim IP
+
+![Screenshot 2024-02-20 211715](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/aaa84318-6010-4318-bcc7-27a18468af0a)
+
+### 3. Use NMAP NSE to find all subdomains of the website.
+
+> All the nse scripts are located in `/usr/share/nmap/scripts/`
+
+sudo nmap --script dns-brute <website>
+
+![Screenshot 2024-02-20 212259](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/4c303341-4069-42d6-bb19-7c441cdf5326)
+
+![Screenshot 2024-02-20 212339](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/5ff48556-9bf5-4d57-8547-43b7da9b4aff)
+
+### 4. Perform a vulnerability scan on the target host using NMAP NSE.
+
+>> Command - `nmap -sV --script=vuln <target ip>`
+
+>> Attacker Machine
+
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/8d471e07-bc28-4f6d-8dc9-0df03979f32e)
+
+
+
 
