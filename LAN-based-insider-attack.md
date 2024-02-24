@@ -28,21 +28,13 @@ To find the Victim gateway.
 
 ![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/4241f597-7659-4b8b-83fb-23fa7b4afafe)
 
-So here the target is 192.168.21.128 and the target gateway is 192.168.21.2
+So here the target is 192.168.142.131 and the target gateway is 192.168.142.2
 
 Then we perform the ARP poisoning attack
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/e62d5c8f-2abc-441d-b7c2-bb39c231ba25)
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/02f628b4-26e2-432c-9bc2-7981d68fe0f3)
 
-
-Now we can see that we are able to see the traffic. So our attack is successful.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/bed044a2-5029-4097-afa0-51c606d31cfb)
-
-
-When analyze the Splunk reports we can see that http request was successful but there was no sign of showing ARP spoof.
-
-
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/f0bd6060-d291-403c-b595-a3881cd8490a)
 
 ## Perform Denial of Service (DoS) attacks using ARP Cache Poisoning attacks.
 
@@ -54,85 +46,23 @@ Scan for hosts
 
 Add hosts as target (only the target ip & not the gateway ip)
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ffbc16e0-a668-4ec0-b365-e79879142357)
-
 Start arp poisoning the victim. 
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/cd343bff-c91a-484b-a10a-059ef3c6db3d)
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/6df7ca18-70cf-490a-a634-929c3e8f357b)
 
 And now run the dos_attack plugin.
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/4a1abc86-03a1-4974-9eb2-e394c7f68198)
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/fc7375f3-1f07-4063-af9b-747d0209b941)
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/0eb005c5-8a27-4b78-ac77-66795e514ed2)
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/f30552dd-7865-4afa-b7ab-305fc9bcc61d)
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ae79726c-674c-42aa-a9e5-ad6e2ef84f62)
+![image](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/8a06f62f-f8fa-4e87-8e5b-6ea9e93608b7)
 
 IN victim Machine.
 
 The victim becomes sluggish as soon as we enable the plugin since the target IP starts sending the victim a large number of packets. Therefore, the victim's web searches just never stop loading.
 
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/0360470a-f9e1-45ce-ad88-7559d89af52b)
-
-
-
-## Perform DNS Spoofing attack using ARP Cache Poisoning attacks
-
-When the ettercap DNS spoofing plugin is activated, it eavesdrops on the victim's DNS queries and replies with a phoney DNS response that includes a phoney IP address. The attacker's computer IP address or any other IP address they want the victim to visit is this false IP address. The victim's DNS queries are picked up by the ettercap DNS spoofing plugin. After capturing a request, the plugin sends the victim's computer a fictitious DNS answer that includes the attacker's IP address or any other address they may have chosen.
-
-
-First we need go to 
-`mousepad /etc/ettercap/etter.conf`
-we need set the ec_uid = 0, ec_gid = 0  
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ea75098a-bc29-4cf7-86da-713382f774ab)
-
-we have remove the hashes from linux category
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/59ce5dc3-be35-476d-a482-9b106b37b3d2)
-
-then go to `mousepad /etc/ettercap/etter.dns`
-and the domain that we need spoof and add the ip of the attcker system
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/822f819e-0458-4f3a-ae06-a23dc57db176)
-
-after confguring both this file we need start our own apache server before that go to  `cd /var/www/html` and modify index.html.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/b3a748db-f878-4890-969a-585c485a6ecc)
-
-and then start apache server `service apache2 start`.And no go to `ettercap -G`.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/983d7851-a5f6-468c-92fd-3cd69e0aa2da)
-
-after starting after few seconds we need to press the stop on the bottom left side.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2493767e-066c-4d60-a429-90b944bde8a7)
-
-after that we need scan for the network which means the connected device ans will display some host lists.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/2446906a-ba80-4367-8416-5bd2c5f0243b)
-
-then we need go to the host list and we need all the hosts in target 1 or target2.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/ce5bcdda-7abd-4a3a-9bc8-1ffa82cb89ec)
-
-and go to plugins and select mange plugins the click on dns spoffing and it will show activating it.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/267d6827-0eda-4081-aa34-0f43e41c5558)
-
-then select arp spoffing and  click ok.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/79b15e88-bc0f-426b-80cc-77b3374e8259)
-
-and go to victims machine  and check if the attack is sucessfull.
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/74c36154-7a6d-403d-bd65-e587dec87e86)
-
-IDENTIFY THE SOURCE OF THE ATTACK JUST BY USING SPLUNK LOGS
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/8205f5e5-a766-4df3-9c25-bdb394ac57b8)
-
-![image](https://github.com/ananthan05/Cyber-Security-/assets/140697378/e6778b1a-c93c-4bd4-b4b2-750fa9fabe27)
+![Uploading Screenshot 2024-02-24 091733.png…]()
 
 ## ICMP redirect (ARP poisoning)
 
