@@ -62,7 +62,7 @@ IN victim Machine.
 
 The victim becomes sluggish as soon as we enable the plugin since the target IP starts sending the victim a large number of packets. Therefore, the victim's web searches just never stop loading.
 
-![Uploading Screenshot 2024-02-24 091733.png…]()
+![Screenshot 2024-02-24 091733](https://github.com/udayk01/CYBER-SECURITY-LAB/assets/52235763/e6d10b21-98c5-498b-b736-4c89bcce98c0)
 
 ## ICMP redirect (ARP poisoning)
 
